@@ -11,21 +11,29 @@ O objetivo é simular operações bancárias reais como criação de contas, dep
 
 A organização do projeto segue a segregação de responsabilidades em POO e MVC (Model-View-Controller, adaptado para um contexto de terminal):
 
-/src
- ├── controllers/
- │       └── ContaController.ts  // 🎮 Lógica de Negócio e CRUD
- ├── models/
- │       ├── Conta.ts            // 🧱 Classe Abstrata (Base)
- │       ├── ContaCorrente.ts    // 🔄 Herança e Implementação
- │       └── ContaPoupanca.ts    // 🔄 Herança e Implementação
- ├── util/
- │       └── colors.ts           // 🎨 Utilitário de Estilização
-.gitignore
-package.json
-tsconfig.json
-README.md                       // Este arquivo
+📦 projeto-conta-bancaria
+├── 📁 controllers
+│   ├── ContaController.ts
+│
+├── 📁 models
+│   ├── Conta.ts
+│   ├── ContaCorrente.ts
+│   ├── ContaPoupanca.ts
+│   ├── Transacao.ts
+│   ├── TipoTransacao.ts   (enum)
+│   ├── Pessoa.ts
+│   ├── Cliente.ts
+│   ├── Banco.ts
+│   ├── AbstractConta.ts   (classe abstrata)
+│
+├── 📁 util
+│   ├── colors.ts
+│
+├── .gitignore
+├── package.json
+├── tsconfig.json
+├── README.md
 
----
 
 ### 🌟 Funcionalidades
 
